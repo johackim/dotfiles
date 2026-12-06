@@ -1,5 +1,7 @@
 #!/bin/bash
 
+[ -f ~/.private_aliases ] && source ~/.private_aliases
+
 s='  |  '
 
 while :; do
