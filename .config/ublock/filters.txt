@@ -58,6 +58,9 @@ facebook.com##+js(trusted-click-element, body > div[id^="mount"] #scrollview ~ d
 facebook.com##div[id^="mount"] div:not([id]):not([class]):not([style]) > div[data-nosnippet]
 facebook.com##+js(aeld, scroll)
 facebook.com##body > div[class*="__fb-light-mode"]
+! Facebook: hide the login popup and unlock scrolling even when the click above does not run (no trust)
+facebook.com##div[id^="mount"] #scrollview ~ div:has([role="dialog"] input[type="password"])
+facebook.com##body:has([role="dialog"] input[type="password"]) #scrollview:style(position: static !important)
 
 ! LinkedIn: login popup shown on public pages (moved to .top-level-modal-container when opened), and keep the page scrollable
 linkedin.com##:is(.contextual-sign-in-modal, .base-contextual-sign-in-modal, .modal--contextual-sign-in)
